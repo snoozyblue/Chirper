@@ -9,7 +9,6 @@ class ChirpController extends Controller
     /**
      * Display a listing of the resource.
      */
-<?php
 
     public function index()
     {
