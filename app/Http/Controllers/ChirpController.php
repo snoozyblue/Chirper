@@ -14,9 +14,9 @@ class ChirpController extends Controller
     public function index()
     {
         $chirps = Chirp::with('user') //Get chirps from current user
-        ->latest() //get the chirps in most recent order
-        ->take(50) //only get the 50 most recent chirps
-        ->get();   //then get the chirps
+            ->latest() //get the chirps in most recent order
+            ->take(50) //only get the 50 most recent chirps
+            ->get();   //then get the chirps
 
         return view('home', ['chirps' => $chirps]);
     }
